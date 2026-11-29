@@ -2,7 +2,7 @@
 #include "src/Algorithms/Searching.cpp"
 #include "src/Algorithms/Sorting.cpp"
 
-#include "src/Containers/Array.cpp"
+#include "src/Containers/Array/Array.cpp"
 #include "src/Containers/CircluarQueue.cpp"
 #include "src/Containers/CircularLinkedList.cpp"
 #include "src/Containers/Deque.cpp"
@@ -23,4 +23,4 @@
 #include "src/Math/NumberTheory.cpp"
 #include "src/Math/Random.cpp"
 
-#include "src/String/String.h"
+#include "src/String/String.cpp"
