@@ -4,7 +4,7 @@
 #include "Include/Wahab/Algorithms/Searching.h"
 #include "Include/Wahab/Algorithms/Sorting.h"
 
-#include "Include/Wahab/Containers/Array.h"
+#include "Include/Wahab/Containers/Array/IntArray.h"
 #include "Include/Wahab/Containers/CircularLinkedList.h"
 #include "Include/Wahab/Containers/CircularQueue.h"
 #include "Include/Wahab/Containers/Deque.h"
