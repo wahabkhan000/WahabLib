@@ -64,7 +64,6 @@ namespace CustomLib
     }
     void IntArray::swap(IntArray &rhs)
     {
-      // Deep copy required but will be included latter
         IntArray *temp = this;
         *this = rhs;
         rhs = *temp;
