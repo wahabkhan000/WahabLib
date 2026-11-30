@@ -1,5 +1,5 @@
-#ifndef IARRAY_H
-#define IARRAY_H
+#ifndef IntARRAY_H
+#define IntARRAY_H
 #include "../../Core/Types.h"
 namespace CustomLib
 {
